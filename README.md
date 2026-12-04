@@ -1,23 +1,18 @@
 # Tic-Tac-Toe — Formal Verification with SymbiYosys
 
-## What this project is
+## Overview
 
 This is a formal verification project for a simple two-player tic-tac-toe design.
+The RTL (`tic_tac_toe.sv`) was generated with Claude. The verification — the
+checker module (`properties.sv`), the SymbiYosys setup (`bmc.sby`), the bug
+report, and the verification plan — is independent work, covering every
+assumption, assertion, and cover property, debugged through to a clean pass
+under bounded model checking, cover, and full k-induction.
 
-The RTL (`tic_tac_toe.sv`) was generated with Claude. The verification — everything
-else in this repo — is entirely my own work: the checker module (`properties.sv`),
-the SymbiYosys setup (`bmc.sby`), the bug report, and the verification plan. I wrote
-every assumption, assertion, and cover property myself, debugged every failure
-myself, and brought the proof to a clean pass under bounded model checking,
-cover, and full k-induction.
-
-## Why formal, not simulation
-
-Simulation can only run a finite number of test cases and can never guarantee a bug
-isn't hiding in some case nobody thought to test. Formal verification mathematically
-proves a property holds for *every* possible input sequence — not just the ones you
-simulated. For a small, well-defined design like this one, that means a real proof
-of correctness, not just confidence from testing.
+Formal verification was used instead of simulation because it mathematically
+proves a property holds for every possible input sequence, not just a finite
+set of test cases. For a small, well-defined design like this one, that gives
+a real proof of correctness rather than confidence from testing.
 
 ## What's checked
 
