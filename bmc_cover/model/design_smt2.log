@@ -1,0 +1,143 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.65+67 (git sha1 1801abf30-dirty, x86_64-w64-mingw32-g++ 13.2.1 -O3)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `tic_tac_toe'. Setting top module to tic_tac_toe.
+
+2.1. Analyzing design hierarchy..
+Top module:  \tic_tac_toe
+Used module:     \properties
+
+2.2. Analyzing design hierarchy..
+Top module:  \tic_tac_toe
+Used module:     \properties
+Removed 0 unused modules.
+Module properties directly or indirectly contains formal properties -> setting "keep" attribute.
+Module tic_tac_toe directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== properties ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      197 wires
+     1258 wire bits
+       61 public wires
+       99 public wire bits
+       16 ports
+       37 port bits
+      186 cells
+       18   $add
+        1   $and
+       16   $anyinit
+        8   $assume
+       13   $cover
+        8   $eq
+       18   $eqx
+       15   $ff
+       51   $logic_and
+        6   $logic_not
+       16   $logic_or
+        2   $lt
+        1   $mul
+        9   $mux
+        1   $not
+        1   $or
+        1   $reduce_bool
+        1   $shl
+
+=== tic_tac_toe ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      110 wires
+      247 wire bits
+       27 public wires
+       77 public wire bits
+       12 ports
+       17 port bits
+      103 cells
+        1   $add
+       33   $and
+        6   $anyinit
+        1   $assume
+        9   $logic_and
+        2   $logic_not
+        1   $logic_or
+        2   $lt
+        1   $mul
+       25   $mux
+        2   $not
+       18   $or
+        1   $reduce_and
+        1   $shl
+        1 submodules
+        1   properties
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      289 tic_tac_toe
+      186 properties
+
+        +----------Count including submodules.
+        | 
+      307 wires
+     1505 wire bits
+       88 public wires
+      176 public wire bits
+       28 ports
+       54 port bits
+        - memories
+        - memory bits
+        - processes
+      289 cells
+       19   $add
+       34   $and
+       22   $anyinit
+        9   $assume
+       13   $cover
+        8   $eq
+       18   $eqx
+       15   $ff
+       60   $logic_and
+        8   $logic_not
+       17   $logic_or
+        4   $lt
+        2   $mul
+       34   $mux
+        3   $not
+       19   $or
+        1   $reduce_and
+        1   $reduce_bool
+        2   $shl
+        1 submodules
+        1   properties
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module properties.
+Creating SMT-LIBv2 representation of module tic_tac_toe.
+
+End of script. Logfile hash: fe65d4a181
+Yosys 0.65+67 (git sha1 1801abf30-dirty, x86_64-w64-mingw32-g++ 13.2.1 -O3)
+Time spent: 10% 2x write_smt2 (0 sec), 10% 2x read_rtlil (0 sec), ...

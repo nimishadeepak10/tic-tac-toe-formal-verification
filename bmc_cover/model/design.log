@@ -1,0 +1,624 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.65+67 (git sha1 1801abf30-dirty, x86_64-w64-mingw32-g++ 13.2.1 -O3)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: properties.sv
+Parsing formal SystemVerilog input from `properties.sv' to AST representation.
+Storing AST representation for module `$abstract\properties'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: tic_tac_toe.sv
+Parsing formal SystemVerilog input from `tic_tac_toe.sv' to AST representation.
+Storing AST representation for module `$abstract\tic_tac_toe'.
+Successfully finished Verilog frontend.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\tic_tac_toe'.
+Generating RTLIL representation for module `\tic_tac_toe'.
+
+3.2.1. Analyzing design hierarchy..
+Top module:  \tic_tac_toe
+
+3.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\properties'.
+Generating RTLIL representation for module `\properties'.
+
+3.2.3. Analyzing design hierarchy..
+Top module:  \tic_tac_toe
+Used module:     \properties
+
+3.2.4. Analyzing design hierarchy..
+Top module:  \tic_tac_toe
+Used module:     \properties
+Removing unused module `$abstract\tic_tac_toe'.
+Removing unused module `$abstract\properties'.
+Removed 2 unused modules.
+Module properties directly or indirectly contains formal properties -> setting "keep" attribute.
+Module tic_tac_toe directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.3. Executing PROC pass (convert processes to netlists).
+
+3.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$properties.sv:164$818 in module properties.
+Marked 3 switch rules as full_case in process $proc$properties.sv:86$189 in module properties.
+Marked 4 switch rules as full_case in process $proc$tic_tac_toe.sv:65$30 in module tic_tac_toe.
+Removed a total of 0 dead cases.
+
+3.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 47 assignments to connections.
+
+3.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\properties.$proc$properties.sv:54$1049'.
+  Set init value: \f_past_valid = 1'0
+
+3.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~23 debug messages>
+
+3.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\properties.$proc$properties.sv:54$1049'.
+Creating decoders for process `\properties.$proc$properties.sv:164$818'.
+     1/17: $1\mask_has_line$func$properties.sv:193$133.$result[0:0]$835
+     2/17: $1\mask_has_line$func$properties.sv:193$133.m[8:0]$836
+     3/17: $1\mask_has_line$func$properties.sv:192$132.$result[0:0]$833
+     4/17: $1\mask_has_line$func$properties.sv:192$132.m[8:0]$834
+     5/17: \cp_p1_win_has_line_EN
+     6/17: \cp_p0_win_has_line_EN
+     7/17: \cp_tie_reached_EN
+     8/17: \cp_board_full_EN
+     9/17: \cp_game_over_stable_EN
+    10/17: \cp_game_over_EN
+    11/17: \cp_win_at_five_moves_EN
+    12/17: \cp_win_p0_EN
+    13/17: \cp_win_p1_EN
+    14/17: \cp_fired_out_of_range_EN
+    15/17: \cp_turn_p1_to_p0_EN
+    16/17: \cp_turn_p0_to_p1_EN
+    17/17: \cp_no_double_fire_EN
+Creating decoders for process `\properties.$proc$properties.sv:86$189'.
+     1/32: $2\mask_has_line$func$properties.sv:126$107.$result[0:0]$768
+     2/32: $2\mask_has_line$func$properties.sv:126$107.m[8:0]$769
+     3/32: $2\mask_has_line$func$properties.sv:122$106.$result[0:0]$742
+     4/32: $2\mask_has_line$func$properties.sv:122$106.m[8:0]$743
+     5/32: $1\mask_has_line$func$properties.sv:126$107.m[8:0]$214
+     6/32: $1\mask_has_line$func$properties.sv:126$107.$result[0:0]$213
+     7/32: $1\mask_has_line$func$properties.sv:122$106.m[8:0]$212
+     8/32: $1\mask_has_line$func$properties.sv:122$106.$result[0:0]$211
+     9/32: \ap_check_game_over_EN
+    10/32: \ap_turn_stable_out_of_range_EN
+    11/32: \ap_p1_mask_stable_out_of_range_EN
+    12/32: \ap_p0_mask_stable_out_of_range_EN
+    13/32: \ap_not_p1_turn_EN
+    14/32: \ap_p0_turn_EN
+    15/32: \ap_not_p0_turn_EN
+    16/32: \ap_p1_turn_EN
+    17/32: \ap_tie_frozen_EN
+    18/32: \ap_win_frozen_EN
+    19/32: \ap_p1_mask_frozen_EN
+    20/32: \ap_p0_mask_frozen_EN
+    21/32: \ap_game_over_stable_EN
+    22/32: \ap_p1_win_has_line_EN
+    23/32: \ap_p0_win_has_line_EN
+    24/32: \ap_tie_needs_nine_moves_EN
+    25/32: \ap_win_needs_five_moves_EN
+    26/32: \ap_turn_matches_counts_p1_EN
+    27/32: \ap_turn_matches_counts_p0_EN
+    28/32: \ap_move_count_balance_EN
+    29/32: \ap_max_nine_moves_EN
+    30/32: \ap_win_never_11_EN
+    31/32: \ap_no_shared_cell_EN
+    32/32: \ap_no_double_fire_EN
+Creating decoders for process `\properties.$proc$properties.sv:70$172'.
+     1/6: \asm_p1_col_stable_EN
+     2/6: \asm_p1_row_stable_EN
+     3/6: \asm_p1_stable_when_waiting_EN
+     4/6: \asm_p0_col_stable_EN
+     5/6: \asm_p0_row_stable_EN
+     6/6: \asm_p0_stable_when_waiting_EN
+Creating decoders for process `\properties.$proc$properties.sv:60$156'.
+     1/6: $assert$properties.sv:66$170_EN
+     2/6: $assert$properties.sv:65$168_EN
+     3/6: $assert$properties.sv:64$166_EN
+     4/6: $assert$properties.sv:63$164_EN
+     5/6: $assert$properties.sv:62$162_EN
+     6/6: $assert$properties.sv:61$160_EN
+Creating decoders for process `\properties.$proc$properties.sv:57$152'.
+     1/1: $assume$properties.sv:57$154_EN
+Creating decoders for process `\properties.$proc$properties.sv:55$151'.
+Creating decoders for process `\tic_tac_toe.$proc$tic_tac_toe.sv:65$30'.
+     1/16: $3\has_line$func$tic_tac_toe.sv:81$2.m[8:0]$70
+     2/16: $3\has_line$func$tic_tac_toe.sv:81$2.$result[0:0]$69
+     3/16: $2\has_line$func$tic_tac_toe.sv:81$2.m[8:0]$43
+     4/16: $2\has_line$func$tic_tac_toe.sv:81$2.$result[0:0]$42
+     5/16: $2\has_line$func$tic_tac_toe.sv:78$1.$result[0:0]$40
+     6/16: $2\has_line$func$tic_tac_toe.sv:78$1.m[8:0]$41
+     7/16: $1\has_line$func$tic_tac_toe.sv:81$2.m[8:0]$39
+     8/16: $1\has_line$func$tic_tac_toe.sv:81$2.$result[0:0]$38
+     9/16: $1\has_line$func$tic_tac_toe.sv:78$1.m[8:0]$37
+    10/16: $1\has_line$func$tic_tac_toe.sv:78$1.$result[0:0]$36
+    11/16: $0\game_over[0:0]
+    12/16: $0\turn[0:0]
+    13/16: $0\p1_mask[8:0]
+    14/16: $0\p0_mask[8:0]
+    15/16: $0\tie[0:0]
+    16/16: $0\win[1:0]
+
+3.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\properties.$past$properties.sv:164$123$0' using process `\properties.$proc$properties.sv:164$818'.
+  created $dff cell `$procdff$1399' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:172$124$0' using process `\properties.$proc$properties.sv:164$818'.
+  created $dff cell `$procdff$1400' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:172$125$0' using process `\properties.$proc$properties.sv:164$818'.
+  created $dff cell `$procdff$1401' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:173$126$0' using process `\properties.$proc$properties.sv:164$818'.
+  created $dff cell `$procdff$1402' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:173$127$0' using process `\properties.$proc$properties.sv:164$818'.
+  created $dff cell `$procdff$1403' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:176$128$0' using process `\properties.$proc$properties.sv:164$818'.
+  created $dff cell `$procdff$1404' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:176$129$0' using process `\properties.$proc$properties.sv:164$818'.
+  created $dff cell `$procdff$1405' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:176$130$0' using process `\properties.$proc$properties.sv:164$818'.
+  created $dff cell `$procdff$1406' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:185$131$0' using process `\properties.$proc$properties.sv:164$818'.
+  created $dff cell `$procdff$1407' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:86$105$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1408' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:130$108$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1409' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:132$109$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1410' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:133$110$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1411' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:134$111$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1412' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:135$112$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1413' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:139$113$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1414' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:139$114$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1415' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:144$115$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1416' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:144$116$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1417' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:150$117$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1418' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:150$118$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1419' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:150$119$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1420' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:151$120$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1421' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:152$121$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1422' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:153$122$0' using process `\properties.$proc$properties.sv:86$189'.
+  created $dff cell `$procdff$1423' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:70$98$0' using process `\properties.$proc$properties.sv:70$172'.
+  created $dff cell `$procdff$1424' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:72$99$0' using process `\properties.$proc$properties.sv:70$172'.
+  created $dff cell `$procdff$1425' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:74$100$0' using process `\properties.$proc$properties.sv:70$172'.
+  created $dff cell `$procdff$1426' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:75$101$0' using process `\properties.$proc$properties.sv:70$172'.
+  created $dff cell `$procdff$1427' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:78$102$0' using process `\properties.$proc$properties.sv:70$172'.
+  created $dff cell `$procdff$1428' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:80$103$0' using process `\properties.$proc$properties.sv:70$172'.
+  created $dff cell `$procdff$1429' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:81$104$0' using process `\properties.$proc$properties.sv:70$172'.
+  created $dff cell `$procdff$1430' with positive edge clock.
+Creating register for signal `\properties.$past$properties.sv:60$97$0' using process `\properties.$proc$properties.sv:60$156'.
+  created $dff cell `$procdff$1431' with positive edge clock.
+Creating register for signal `\properties.\f_past_valid' using process `\properties.$proc$properties.sv:55$151'.
+  created $dff cell `$procdff$1432' with positive edge clock.
+Creating register for signal `\tic_tac_toe.\win' using process `\tic_tac_toe.$proc$tic_tac_toe.sv:65$30'.
+  created $dff cell `$procdff$1433' with positive edge clock.
+Creating register for signal `\tic_tac_toe.\tie' using process `\tic_tac_toe.$proc$tic_tac_toe.sv:65$30'.
+  created $dff cell `$procdff$1434' with positive edge clock.
+Creating register for signal `\tic_tac_toe.\p0_mask' using process `\tic_tac_toe.$proc$tic_tac_toe.sv:65$30'.
+  created $dff cell `$procdff$1435' with positive edge clock.
+Creating register for signal `\tic_tac_toe.\p1_mask' using process `\tic_tac_toe.$proc$tic_tac_toe.sv:65$30'.
+  created $dff cell `$procdff$1436' with positive edge clock.
+Creating register for signal `\tic_tac_toe.\turn' using process `\tic_tac_toe.$proc$tic_tac_toe.sv:65$30'.
+  created $dff cell `$procdff$1437' with positive edge clock.
+Creating register for signal `\tic_tac_toe.\game_over' using process `\tic_tac_toe.$proc$tic_tac_toe.sv:65$30'.
+  created $dff cell `$procdff$1438' with positive edge clock.
+
+3.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `properties.$proc$properties.sv:54$1049'.
+Found and cleaned up 1 empty switch in `\properties.$proc$properties.sv:164$818'.
+Removing empty process `properties.$proc$properties.sv:164$818'.
+Found and cleaned up 12 empty switches in `\properties.$proc$properties.sv:86$189'.
+Removing empty process `properties.$proc$properties.sv:86$189'.
+Found and cleaned up 3 empty switches in `\properties.$proc$properties.sv:70$172'.
+Removing empty process `properties.$proc$properties.sv:70$172'.
+Found and cleaned up 1 empty switch in `\properties.$proc$properties.sv:60$156'.
+Removing empty process `properties.$proc$properties.sv:60$156'.
+Found and cleaned up 1 empty switch in `\properties.$proc$properties.sv:57$152'.
+Removing empty process `properties.$proc$properties.sv:57$152'.
+Removing empty process `properties.$proc$properties.sv:55$151'.
+Found and cleaned up 5 empty switches in `\tic_tac_toe.$proc$tic_tac_toe.sv:65$30'.
+Removing empty process `tic_tac_toe.$proc$tic_tac_toe.sv:65$30'.
+Cleaned up 23 empty switches.
+
+3.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module properties.
+<suppressed ~341 debug messages>
+Optimizing module tic_tac_toe.
+<suppressed ~19 debug messages>
+
+3.4. Executing FUTURE pass.
+
+3.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module properties.
+Optimizing module tic_tac_toe.
+
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \properties..
+Finding unused cells or wires in module \tic_tac_toe..
+Removed 37 unused cells and 654 unused wires.
+<suppressed ~45 debug messages>
+
+3.7. Executing CHECK pass (checking for obvious problems).
+Checking module properties...
+Checking module tic_tac_toe...
+Found and reported 0 problems.
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module properties.
+Optimizing module tic_tac_toe.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\properties'.
+Computing hashes of 678 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 507 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 474 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 456 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 438 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 420 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 402 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 384 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 366 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 348 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 332 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 327 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 326 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+<suppressed ~1056 debug messages>
+Finding identical cells in module `\tic_tac_toe'.
+Computing hashes of 104 cells of `\tic_tac_toe'.
+Finding duplicate cells in `\tic_tac_toe'.
+Computing hashes of 102 cells of `\tic_tac_toe'.
+Finding duplicate cells in `\tic_tac_toe'.
+<suppressed ~6 debug messages>
+Removed a total of 354 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \properties..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tic_tac_toe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~167 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \properties.
+  Optimizing cells in module \tic_tac_toe.
+Performed a total of 0 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\properties'.
+Computing hashes of 326 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 293 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Computing hashes of 281 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+<suppressed ~135 debug messages>
+Finding identical cells in module `\tic_tac_toe'.
+Computing hashes of 102 cells of `\tic_tac_toe'.
+Finding duplicate cells in `\tic_tac_toe'.
+Removed a total of 45 cells.
+
+3.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \properties..
+Finding unused cells or wires in module \tic_tac_toe..
+Removed 0 unused cells and 371 unused wires.
+<suppressed ~2 debug messages>
+
+3.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module properties.
+Optimizing module tic_tac_toe.
+
+3.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \properties..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \tic_tac_toe..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~89 debug messages>
+
+3.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \properties.
+  Optimizing cells in module \tic_tac_toe.
+Performed a total of 0 changes.
+
+3.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\properties'.
+Computing hashes of 281 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Finding identical cells in module `\tic_tac_toe'.
+Computing hashes of 102 cells of `\tic_tac_toe'.
+Finding duplicate cells in `\tic_tac_toe'.
+Removed a total of 0 cells.
+
+3.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \properties..
+Finding unused cells or wires in module \tic_tac_toe..
+
+3.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module properties.
+Optimizing module tic_tac_toe.
+
+3.8.14. Finished fast OPT passes. (There is nothing left to do.)
+
+3.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 4) from port B of cell properties.$mul$properties.sv:35$141 ($mul).
+Removed top 8 bits (of 9) from port A of cell properties.$shl$properties.sv:36$143 ($shl).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:104$471 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:104$475 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:104$479 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:104$511 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:108$533 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:108$537 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:108$541 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:108$561 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:108$565 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:108$569 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:108$573 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:108$577 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:108$590 ($add).
+Removed top 31 bits (of 32) from port A of cell properties.$add$properties.sv:113$596 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:113$596 ($add).
+Removed top 30 bits (of 32) from port Y of cell properties.$add$properties.sv:113$596 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:113$604 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:113$656 ($add).
+Removed top 1 bits (of 4) from port B of cell properties.$ge$properties.sv:113$666 ($ge).
+Removed top 1 bits (of 2) from port B of cell properties.$eq$properties.sv:158$813 ($eq).
+Removed top 30 bits (of 32) from port A of cell properties.$add$properties.sv:181$856 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:181$856 ($add).
+Removed top 29 bits (of 32) from port Y of cell properties.$add$properties.sv:181$856 ($add).
+Removed top 1 bits (of 4) from port B of cell properties.$eq$properties.sv:181$922 ($eq).
+Removed top 31 bits (of 32) from port A of cell properties.$add$properties.sv:188$964 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:188$964 ($add).
+Removed top 30 bits (of 32) from port Y of cell properties.$add$properties.sv:188$964 ($add).
+Removed top 31 bits (of 32) from port B of cell properties.$add$properties.sv:188$996 ($add).
+Removed top 30 bits (of 32) from wire properties.$add$properties.sv:100$333_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$332_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$328_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$324_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$320_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$316_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$312_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$308_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$304_Y.
+Removed top 29 bits (of 32) from wire properties.$add$properties.sv:100$301_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$300_Y.
+Removed top 30 bits (of 32) from wire properties.$add$properties.sv:100$297_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$296_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$364_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$360_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$356_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$352_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$348_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$344_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$340_Y.
+Removed top 31 bits (of 32) from wire properties.$eqx$properties.sv:100$336_Y.
+Removed top 2 bits (of 4) from port B of cell tic_tac_toe.$mul$tic_tac_toe.sv:53$16 ($mul).
+Removed top 8 bits (of 9) from port A of cell tic_tac_toe.$shl$tic_tac_toe.sv:54$18 ($shl).
+
+3.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \properties..
+Finding unused cells or wires in module \tic_tac_toe..
+Removed 0 unused cells and 21 unused wires.
+<suppressed ~1 debug messages>
+
+3.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.12. Executing OPT pass (performing simple optimizations).
+
+3.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module properties.
+Optimizing module tic_tac_toe.
+
+3.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\properties'.
+Computing hashes of 281 cells of `\properties'.
+Finding duplicate cells in `\properties'.
+Finding identical cells in module `\tic_tac_toe'.
+Computing hashes of 102 cells of `\tic_tac_toe'.
+Finding duplicate cells in `\tic_tac_toe'.
+Removed a total of 0 cells.
+
+3.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \properties..
+Finding unused cells or wires in module \tic_tac_toe..
+
+3.12.4. Finished fast OPT passes.
+
+3.13. Executing SORT pass.
+
+3.14. Printing statistics.
+
+=== properties ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      275 wires
+     1501 wire bits
+       69 public wires
+      103 public wire bits
+       16 ports
+       37 port bits
+      281 cells
+       21   $add
+        2   $and
+       50   $check
+       34   $dff
+       18   $eq
+       18   $eqx
+        1   $ge
+        1   $le
+       58   $logic_and
+       14   $logic_not
+       20   $logic_or
+        2   $lt
+        1   $mul
+       33   $mux
+        1   $ne
+        3   $not
+        1   $or
+        1   $reduce_bool
+        1   $shl
+        1   $sub
+
+=== tic_tac_toe ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      109 wires
+      246 wire bits
+       27 public wires
+       77 public wire bits
+       12 ports
+       17 port bits
+      101 cells
+        1   $add
+       33   $and
+        6   $dff
+        9   $logic_and
+        2   $logic_not
+        1   $logic_or
+        2   $lt
+        1   $mul
+       25   $mux
+        1   $not
+       18   $or
+        1   $reduce_and
+        1   $shl
+        1 submodules
+        1   properties
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      382 tic_tac_toe
+      281 properties
+
+        +----------Count including submodules.
+        | 
+      384 wires
+     1747 wire bits
+       96 public wires
+      180 public wire bits
+       28 ports
+       54 port bits
+        - memories
+        - memory bits
+        - processes
+      382 cells
+       22   $add
+       35   $and
+       50   $check
+       40   $dff
+       18   $eq
+       18   $eqx
+        1   $ge
+        1   $le
+       67   $logic_and
+       16   $logic_not
+       21   $logic_or
+        4   $lt
+        2   $mul
+       58   $mux
+        1   $ne
+        4   $not
+       19   $or
+        1   $reduce_and
+        1   $reduce_bool
+        2   $shl
+        1   $sub
+        1 submodules
+        1   properties
+
+3.15. Executing CHECK pass (checking for obvious problems).
+Checking module properties...
+Checking module tic_tac_toe...
+Found and reported 0 problems.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `tic_tac_toe'. Setting top module to tic_tac_toe.
+
+4.1. Analyzing design hierarchy..
+Top module:  \tic_tac_toe
+Used module:     \properties
+
+4.2. Analyzing design hierarchy..
+Top module:  \tic_tac_toe
+Used module:     \properties
+Removed 0 unused modules.
+Module properties directly or indirectly contains formal properties -> setting "keep" attribute.
+Module tic_tac_toe directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5. Executing jny backend.
+
+6. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 788f12c5a9
+Yosys 0.65+67 (git sha1 1801abf30-dirty, x86_64-w64-mingw32-g++ 13.2.1 -O3)
+Time spent: 3% 6x opt_expr (0 sec), 3% 5x opt_clean (0 sec), ...

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-03T19:26:55" hostname="DESKTOP-15NOSCM" package="bmc" id="0" name="bmc" tests="43" errors="0" failures="0" time="0" skipped="13">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="bmc" name="build execution" time="0">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:61.5-61.26" time="0" type="ASSERT" location="properties.sv:61.5-61.26" id="_witness_.check_assert_properties_sv_61_160">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:62.5-62.29" time="0" type="ASSERT" location="properties.sv:62.5-62.29" id="_witness_.check_assert_properties_sv_62_162">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:63.5-63.29" time="0" type="ASSERT" location="properties.sv:63.5-63.29" id="_witness_.check_assert_properties_sv_63_164">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:64.5-64.31" time="0" type="ASSERT" location="properties.sv:64.5-64.31" id="_witness_.check_assert_properties_sv_64_166">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:65.5-65.26" time="0" type="ASSERT" location="properties.sv:65.5-65.26" id="_witness_.check_assert_properties_sv_65_168">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:66.5-66.25" time="0" type="ASSERT" location="properties.sv:66.5-66.25" id="_witness_.check_assert_properties_sv_66_170">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:158.9-158.86" time="0" type="ASSERT" location="properties.sv:158.9-158.86" id="ap_check_game_over">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:131.9-131.56" time="0" type="ASSERT" location="properties.sv:131.9-131.56" id="ap_game_over_stable">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:98.5-98.84" time="0" type="ASSERT" location="properties.sv:98.5-98.84" id="ap_max_nine_moves">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:100.5-100.147" time="0" type="ASSERT" location="properties.sv:100.5-100.147" id="ap_move_count_balance">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:89.5-89.54" time="0" type="ASSERT" location="properties.sv:89.5-89.54" id="ap_no_double_fire">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:92.5-92.60" time="0" type="ASSERT" location="properties.sv:92.5-92.60" id="ap_no_shared_cell">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:141.9-141.43" time="0" type="ASSERT" location="properties.sv:141.9-141.43" id="ap_not_p0_turn">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:146.9-146.43" time="0" type="ASSERT" location="properties.sv:146.9-146.43" id="ap_not_p1_turn">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:132.9-132.62" time="0" type="ASSERT" location="properties.sv:132.9-132.62" id="ap_p0_mask_frozen">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:151.9-151.75" time="0" type="ASSERT" location="properties.sv:151.9-151.75" id="ap_p0_mask_stable_out_of_range">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:145.9-145.38" time="0" type="ASSERT" location="properties.sv:145.9-145.38" id="ap_p0_turn">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:122.9-122.60" time="0" type="ASSERT" location="properties.sv:122.9-122.60" id="ap_p0_win_has_line">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:133.9-133.62" time="0" type="ASSERT" location="properties.sv:133.9-133.62" id="ap_p1_mask_frozen">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:152.9-152.75" time="0" type="ASSERT" location="properties.sv:152.9-152.75" id="ap_p1_mask_stable_out_of_range">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:140.9-140.38" time="0" type="ASSERT" location="properties.sv:140.9-140.38" id="ap_p1_turn">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:126.9-126.60" time="0" type="ASSERT" location="properties.sv:126.9-126.60" id="ap_p1_win_has_line">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:135.9-135.50" time="0" type="ASSERT" location="properties.sv:135.9-135.50" id="ap_tie_frozen">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:117.9-117.94" time="0" type="ASSERT" location="properties.sv:117.9-117.94" id="ap_tie_needs_nine_moves">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:104.9-104.87" time="0" type="ASSERT" location="properties.sv:104.9-104.87" id="ap_turn_matches_counts_p0">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:108.9-108.93" time="0" type="ASSERT" location="properties.sv:108.9-108.93" id="ap_turn_matches_counts_p1">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:153.9-153.66" time="0" type="ASSERT" location="properties.sv:153.9-153.66" id="ap_turn_stable_out_of_range">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:134.9-134.50" time="0" type="ASSERT" location="properties.sv:134.9-134.50" id="ap_win_frozen">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:113.9-113.94" time="0" type="ASSERT" location="properties.sv:113.9-113.94" id="ap_win_needs_five_moves">
+</testcase>
+<testcase classname="bmc" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:95.5-95.43" time="0" type="ASSERT" location="properties.sv:95.5-95.43" id="ap_win_never_11">
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:188.5-188.81" time="0" type="COVER" location="properties.sv:188.5-188.81" id="cp_board_full">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:176.5-176.90" time="0" type="COVER" location="properties.sv:176.5-176.90" id="cp_fired_out_of_range">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:184.5-184.36" time="0" type="COVER" location="properties.sv:184.5-184.36" id="cp_game_over">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:185.5-185.63" time="0" type="COVER" location="properties.sv:185.5-185.63" id="cp_game_over_stable">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:167.5-167.53" time="0" type="COVER" location="properties.sv:167.5-167.53" id="cp_no_double_fire">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:192.5-192.71" time="0" type="COVER" location="properties.sv:192.5-192.71" id="cp_p0_win_has_line">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:193.5-193.71" time="0" type="COVER" location="properties.sv:193.5-193.71" id="cp_p1_win_has_line">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:189.5-189.32" time="0" type="COVER" location="properties.sv:189.5-189.32" id="cp_tie_reached">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:172.5-172.73" time="0" type="COVER" location="properties.sv:172.5-172.73" id="cp_turn_p0_to_p1">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:173.5-173.73" time="0" type="COVER" location="properties.sv:173.5-173.73" id="cp_turn_p1_to_p0">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:181.5-181.104" time="0" type="COVER" location="properties.sv:181.5-181.104" id="cp_win_at_five_moves">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:180.5-180.36" time="0" type="COVER" location="properties.sv:180.5-180.36" id="cp_win_p0">
+<skipped />
+</testcase>
+<testcase classname="bmc" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:179.5-179.36" time="0" type="COVER" location="properties.sv:179.5-179.36" id="cp_win_p1">
+<skipped />
+</testcase>
+<system-out>SBY 19:26:47 [bmc_bmc] Removing directory 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_bmc'.
+SBY 19:26:47 [bmc_bmc] Copy 'C:\Users\Nimisha\verification_tb\tic_tac_toe\properties.sv' to 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_bmc\src\properties.sv'.
+SBY 19:26:47 [bmc_bmc] Copy 'C:\Users\Nimisha\verification_tb\tic_tac_toe\tic_tac_toe.sv' to 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_bmc\src\tic_tac_toe.sv'.
+SBY 19:26:47 [bmc_bmc] engine_0: smtbmc
+SBY 19:26:47 [bmc_bmc] base: starting process &quot;cd bmc_bmc/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 19:26:48 [bmc_bmc] base: finished (returncode=0)
+SBY 19:26:48 [bmc_bmc] prep: starting process &quot;cd bmc_bmc/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 19:26:48 [bmc_bmc] prep: finished (returncode=0)
+SBY 19:26:48 [bmc_bmc] smt2: starting process &quot;cd bmc_bmc/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 19:26:49 [bmc_bmc] smt2: finished (returncode=0)
+SBY 19:26:49 [bmc_bmc] engine_0: starting process &quot;cd bmc_bmc&amp; yosys-smtbmc --presat --unroll --noprogress -t 10  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Solver: yices
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 2..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 2..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 3..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 3..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 4..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 4..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 5..
+SBY 19:26:49 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 5..
+SBY 19:26:50 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 6..
+SBY 19:26:50 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 6..
+SBY 19:26:50 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 7..
+SBY 19:26:50 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 7..
+SBY 19:26:50 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 8..
+SBY 19:26:50 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 8..
+SBY 19:26:50 [bmc_bmc] engine_0: ##   0:00:00  Checking assumptions in step 9..
+SBY 19:26:50 [bmc_bmc] engine_0: ##   0:00:00  Checking assertions in step 9..
+SBY 19:26:50 [bmc_bmc] engine_0: ##   0:00:00  Status: passed
+SBY 19:26:55 [bmc_bmc] engine_0: finished (returncode=0)
+SBY 19:26:55 [bmc_bmc] engine_0: Status returned by engine: pass
+SBY 19:26:55 [bmc_bmc] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:07 (7)
+SBY 19:26:55 [bmc_bmc] summary: Elapsed process time unvailable on Windows
+SBY 19:26:55 [bmc_bmc] summary: engine_0 (smtbmc) returned pass
+SBY 19:26:55 [bmc_bmc] summary: engine_0 did not produce any traces
+SBY 19:26:55 [bmc_bmc] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

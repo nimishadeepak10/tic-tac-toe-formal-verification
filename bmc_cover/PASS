@@ -1,0 +1,34 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:07 (7)
+Elapsed process time unvailable on Windows
+engine_0 (smtbmc) returned pass
+cover trace: engine_0\trace0.vcd
+cover trace: engine_0\trace0.yw
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_no_double_fire at properties.sv:167.5-167.53 step 3
+cover trace: engine_0\trace1.vcd
+cover trace: engine_0\trace1.yw
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_fired_out_of_range at properties.sv:176.5-176.90 step 3
+cover trace: engine_0\trace2.vcd
+cover trace: engine_0\trace2.yw
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_turn_p0_to_p1 at properties.sv:172.5-172.73 step 3
+cover trace: engine_0\trace3.vcd
+cover trace: engine_0\trace3.yw
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_turn_p1_to_p0 at properties.sv:173.5-173.73 step 4
+cover trace: engine_0\trace4.vcd
+cover trace: engine_0\trace4.yw
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_game_over at properties.sv:184.5-184.36 step 7
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_p0_win_has_line at properties.sv:192.5-192.71 step 7
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_win_at_five_moves at properties.sv:181.5-181.104 step 7
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_win_p0 at properties.sv:180.5-180.36 step 7
+cover trace: engine_0\trace5.vcd
+cover trace: engine_0\trace5.yw
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_p1_win_has_line at properties.sv:193.5-193.71 step 8
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_win_p1 at properties.sv:179.5-179.36 step 8
+cover trace: engine_0\trace6.vcd
+cover trace: engine_0\trace6.yw
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_game_over_stable at properties.sv:185.5-185.63 step 8
+cover trace: engine_0\trace7.vcd
+cover trace: engine_0\trace7.yw
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_board_full at properties.sv:188.5-188.81 step 11
+cover trace: engine_0\trace8.vcd
+cover trace: engine_0\trace8.yw
+  reached cover statement tic_tac_toe.formal_properties_inst.cp_tie_reached at properties.sv:189.5-189.32 step 11

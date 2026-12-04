@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-03T19:26:55" hostname="DESKTOP-15NOSCM" package="bmc" id="0" name="cover" tests="43" errors="0" failures="0" time="0" skipped="30">
+<properties>
+<property name="os" value="Windows"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="cover" name="build execution" time="0">
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:61.5-61.26" time="0" type="ASSERT" location="properties.sv:61.5-61.26" id="_witness_.check_assert_properties_sv_61_160">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:62.5-62.29" time="0" type="ASSERT" location="properties.sv:62.5-62.29" id="_witness_.check_assert_properties_sv_62_162">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:63.5-63.29" time="0" type="ASSERT" location="properties.sv:63.5-63.29" id="_witness_.check_assert_properties_sv_63_164">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:64.5-64.31" time="0" type="ASSERT" location="properties.sv:64.5-64.31" id="_witness_.check_assert_properties_sv_64_166">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:65.5-65.26" time="0" type="ASSERT" location="properties.sv:65.5-65.26" id="_witness_.check_assert_properties_sv_65_168">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:66.5-66.25" time="0" type="ASSERT" location="properties.sv:66.5-66.25" id="_witness_.check_assert_properties_sv_66_170">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:158.9-158.86" time="0" type="ASSERT" location="properties.sv:158.9-158.86" id="ap_check_game_over">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:131.9-131.56" time="0" type="ASSERT" location="properties.sv:131.9-131.56" id="ap_game_over_stable">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:98.5-98.84" time="0" type="ASSERT" location="properties.sv:98.5-98.84" id="ap_max_nine_moves">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:100.5-100.147" time="0" type="ASSERT" location="properties.sv:100.5-100.147" id="ap_move_count_balance">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:89.5-89.54" time="0" type="ASSERT" location="properties.sv:89.5-89.54" id="ap_no_double_fire">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:92.5-92.60" time="0" type="ASSERT" location="properties.sv:92.5-92.60" id="ap_no_shared_cell">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:141.9-141.43" time="0" type="ASSERT" location="properties.sv:141.9-141.43" id="ap_not_p0_turn">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:146.9-146.43" time="0" type="ASSERT" location="properties.sv:146.9-146.43" id="ap_not_p1_turn">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:132.9-132.62" time="0" type="ASSERT" location="properties.sv:132.9-132.62" id="ap_p0_mask_frozen">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:151.9-151.75" time="0" type="ASSERT" location="properties.sv:151.9-151.75" id="ap_p0_mask_stable_out_of_range">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:145.9-145.38" time="0" type="ASSERT" location="properties.sv:145.9-145.38" id="ap_p0_turn">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:122.9-122.60" time="0" type="ASSERT" location="properties.sv:122.9-122.60" id="ap_p0_win_has_line">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:133.9-133.62" time="0" type="ASSERT" location="properties.sv:133.9-133.62" id="ap_p1_mask_frozen">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:152.9-152.75" time="0" type="ASSERT" location="properties.sv:152.9-152.75" id="ap_p1_mask_stable_out_of_range">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:140.9-140.38" time="0" type="ASSERT" location="properties.sv:140.9-140.38" id="ap_p1_turn">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:126.9-126.60" time="0" type="ASSERT" location="properties.sv:126.9-126.60" id="ap_p1_win_has_line">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:135.9-135.50" time="0" type="ASSERT" location="properties.sv:135.9-135.50" id="ap_tie_frozen">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:117.9-117.94" time="0" type="ASSERT" location="properties.sv:117.9-117.94" id="ap_tie_needs_nine_moves">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:104.9-104.87" time="0" type="ASSERT" location="properties.sv:104.9-104.87" id="ap_turn_matches_counts_p0">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:108.9-108.93" time="0" type="ASSERT" location="properties.sv:108.9-108.93" id="ap_turn_matches_counts_p1">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:153.9-153.66" time="0" type="ASSERT" location="properties.sv:153.9-153.66" id="ap_turn_stable_out_of_range">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:134.9-134.50" time="0" type="ASSERT" location="properties.sv:134.9-134.50" id="ap_win_frozen">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:113.9-113.94" time="0" type="ASSERT" location="properties.sv:113.9-113.94" id="ap_win_needs_five_moves">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property ASSERT in tic_tac_toe/formal_properties_inst at properties.sv:95.5-95.43" time="0" type="ASSERT" location="properties.sv:95.5-95.43" id="ap_win_never_11">
+<skipped />
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:188.5-188.81" time="0" type="COVER" location="properties.sv:188.5-188.81" id="cp_board_full" tracefile="engine_0\trace7.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:176.5-176.90" time="0" type="COVER" location="properties.sv:176.5-176.90" id="cp_fired_out_of_range" tracefile="engine_0\trace1.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:184.5-184.36" time="0" type="COVER" location="properties.sv:184.5-184.36" id="cp_game_over" tracefile="engine_0\trace4.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:185.5-185.63" time="0" type="COVER" location="properties.sv:185.5-185.63" id="cp_game_over_stable" tracefile="engine_0\trace6.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:167.5-167.53" time="0" type="COVER" location="properties.sv:167.5-167.53" id="cp_no_double_fire" tracefile="engine_0\trace0.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:192.5-192.71" time="0" type="COVER" location="properties.sv:192.5-192.71" id="cp_p0_win_has_line" tracefile="engine_0\trace4.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:193.5-193.71" time="0" type="COVER" location="properties.sv:193.5-193.71" id="cp_p1_win_has_line" tracefile="engine_0\trace5.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:189.5-189.32" time="0" type="COVER" location="properties.sv:189.5-189.32" id="cp_tie_reached" tracefile="engine_0\trace8.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:172.5-172.73" time="0" type="COVER" location="properties.sv:172.5-172.73" id="cp_turn_p0_to_p1" tracefile="engine_0\trace2.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:173.5-173.73" time="0" type="COVER" location="properties.sv:173.5-173.73" id="cp_turn_p1_to_p0" tracefile="engine_0\trace3.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:181.5-181.104" time="0" type="COVER" location="properties.sv:181.5-181.104" id="cp_win_at_five_moves" tracefile="engine_0\trace4.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:180.5-180.36" time="0" type="COVER" location="properties.sv:180.5-180.36" id="cp_win_p0" tracefile="engine_0\trace4.vcd">
+</testcase>
+<testcase classname="cover" name="Property COVER in tic_tac_toe/formal_properties_inst at properties.sv:179.5-179.36" time="0" type="COVER" location="properties.sv:179.5-179.36" id="cp_win_p1" tracefile="engine_0\trace5.vcd">
+</testcase>
+<system-out>SBY 19:26:47 [bmc_bmc] Removing directory 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_bmc'.
+SBY 19:26:47 [bmc_cover] Removing directory 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_cover'.
+SBY 19:26:47 [bmc_cover] Copy 'C:\Users\Nimisha\verification_tb\tic_tac_toe\properties.sv' to 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_cover\src\properties.sv'.
+SBY 19:26:47 [bmc_cover] Copy 'C:\Users\Nimisha\verification_tb\tic_tac_toe\tic_tac_toe.sv' to 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_cover\src\tic_tac_toe.sv'.
+SBY 19:26:47 [bmc_cover] engine_0: smtbmc
+SBY 19:26:47 [bmc_cover] base: starting process &quot;cd bmc_cover/src&amp; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 19:26:48 [bmc_cover] base: finished (returncode=0)
+SBY 19:26:48 [bmc_cover] prep: starting process &quot;cd bmc_cover/model&amp; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 19:26:49 [bmc_cover] prep: finished (returncode=0)
+SBY 19:26:49 [bmc_cover] smt2: starting process &quot;cd bmc_cover/model&amp; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 19:26:50 [bmc_cover] smt2: finished (returncode=0)
+SBY 19:26:50 [bmc_cover] engine_0: starting process &quot;cd bmc_cover&amp; yosys-smtbmc --presat --unroll -c --noprogress -t 20  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2&quot;
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Solver: yices
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at tic_tac_toe.formal_properties_inst: cp_no_double_fire
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at tic_tac_toe.formal_properties_inst: cp_fired_out_of_range
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at tic_tac_toe.formal_properties_inst: cp_turn_p0_to_p1
+SBY 19:26:50 [bmc_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 4 at tic_tac_toe.formal_properties_inst: cp_turn_p1_to_p0
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 7 at tic_tac_toe.formal_properties_inst: cp_game_over
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 7 at tic_tac_toe.formal_properties_inst: cp_p0_win_has_line
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 7 at tic_tac_toe.formal_properties_inst: cp_win_at_five_moves
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 7 at tic_tac_toe.formal_properties_inst: cp_win_p0
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 8 at tic_tac_toe.formal_properties_inst: cp_p1_win_has_line
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 8 at tic_tac_toe.formal_properties_inst: cp_win_p1
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace5.vcd
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace5_tb.v
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace5.smtc
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace5.yw
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Reached cover statement in step 8 at tic_tac_toe.formal_properties_inst: cp_game_over_stable
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace6.vcd
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace6_tb.v
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace6.smtc
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace6.yw
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY 19:26:51 [bmc_cover] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY 19:26:52 [bmc_cover] engine_0: ##   0:00:01  Checking cover reachability in step 10..
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:03  Checking cover reachability in step 11..
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Reached cover statement in step 11 at tic_tac_toe.formal_properties_inst: cp_board_full
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Writing trace to VCD file: engine_0/trace7.vcd
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Writing trace to Verilog testbench: engine_0/trace7_tb.v
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Writing trace to constraints file: engine_0/trace7.smtc
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Writing trace to Yosys witness file: engine_0/trace7.yw
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Checking cover reachability in step 11..
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Reached cover statement in step 11 at tic_tac_toe.formal_properties_inst: cp_tie_reached
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Writing trace to VCD file: engine_0/trace8.vcd
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Writing trace to Verilog testbench: engine_0/trace8_tb.v
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Writing trace to constraints file: engine_0/trace8.smtc
+SBY 19:26:54 [bmc_cover] engine_0: ##   0:00:04  Writing trace to Yosys witness file: engine_0/trace8.yw
+SBY 19:26:55 [bmc_cover] engine_0: ##   0:00:04  Status: passed
+SBY 19:26:55 [bmc_cover] engine_0: finished (returncode=0)
+SBY 19:26:55 [bmc_cover] engine_0: Status returned by engine: pass
+SBY 19:26:55 [bmc_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:07 (7)
+SBY 19:26:55 [bmc_cover] summary: Elapsed process time unvailable on Windows
+SBY 19:26:55 [bmc_cover] summary: engine_0 (smtbmc) returned pass
+SBY 19:26:55 [bmc_cover] summary: cover trace: bmc_cover\engine_0\trace0.vcd
+SBY 19:26:55 [bmc_cover] summary:   reached cover statement tic_tac_toe.formal_properties_inst.cp_no_double_fire at properties.sv:167.5-167.53 step 3
+SBY 19:26:55 [bmc_cover] summary: cover trace: bmc_cover\engine_0\trace1.vcd
+SBY 19:26:55 [bmc_cover] summary:   reached cover statement tic_tac_toe.formal_properties_inst.cp_fired_out_of_range at properties.sv:176.5-176.90 step 3
+SBY 19:26:55 [bmc_cover] summary: cover trace: bmc_cover\engine_0\trace2.vcd
+SBY 19:26:55 [bmc_cover] summary:   reached cover statement tic_tac_toe.formal_properties_inst.cp_turn_p0_to_p1 at properties.sv:172.5-172.73 step 3
+SBY 19:26:55 [bmc_cover] summary: cover trace: bmc_cover\engine_0\trace3.vcd
+SBY 19:26:55 [bmc_cover] summary:   reached cover statement tic_tac_toe.formal_properties_inst.cp_turn_p1_to_p0 at properties.sv:173.5-173.73 step 4
+SBY 19:26:55 [bmc_cover] summary: cover trace: bmc_cover\engine_0\trace4.vcd
+SBY 19:26:55 [bmc_cover] summary:   reached cover statement tic_tac_toe.formal_properties_inst.cp_game_over at properties.sv:184.5-184.36 step 7
+SBY 19:26:55 [bmc_cover] summary:   reached cover statement tic_tac_toe.formal_properties_inst.cp_p0_win_has_line at properties.sv:192.5-192.71 step 7
+SBY 19:26:55 [bmc_cover] summary:   reached cover statement tic_tac_toe.formal_properties_inst.cp_win_at_five_moves at properties.sv:181.5-181.104 step 7
+SBY 19:26:55 [bmc_cover] summary:   reached cover statement tic_tac_toe.formal_properties_inst.cp_win_p0 at properties.sv:180.5-180.36 step 7
+SBY 19:26:55 [bmc_cover] summary: and 4 further traces
+SBY 19:26:55 [bmc_cover] summary: see bmc_cover/PASS for a complete summary
+SBY 19:26:55 [bmc_cover] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

@@ -1,0 +1,14 @@
+[options]
+mode prove
+depth 10
+
+[engines]
+smtbmc 
+
+[script]
+read -formal -sv properties.sv tic_tac_toe.sv
+prep -top tic_tac_toe
+
+[files]
+properties.sv
+tic_tac_toe.sv

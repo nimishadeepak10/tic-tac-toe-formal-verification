@@ -1,0 +1,45 @@
+{
+  "format": "Yosys Witness Trace",
+  "generator": "smtbmc",
+  "clocks": [
+    {"path": ["\\clk"], "edge": "posedge", "offset": 0}
+  ],
+  "signals": [
+    {"path": ["\\clk"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\p0_col"], "width": 2, "offset": 0, "init_only": false},
+    {"path": ["\\p0_row"], "width": 2, "offset": 0, "init_only": false},
+    {"path": ["\\p0_valid"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\p1_col"], "width": 2, "offset": 0, "init_only": false},
+    {"path": ["\\p1_row"], "width": 2, "offset": 0, "init_only": false},
+    {"path": ["\\p1_valid"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\rst_n"], "width": 1, "offset": 0, "init_only": false},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1399"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1400"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1401"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1402"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1403"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1404"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1405"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1406"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1407"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1424"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1425"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1426"], "width": 2, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1427"], "width": 2, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1428"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1429"], "width": 2, "offset": 0, "init_only": true},
+    {"path": ["\\formal_properties_inst", "\\_witness_", "\\anyinit_procdff_1430"], "width": 2, "offset": 0, "init_only": true},
+    {"path": ["\\game_over"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\p0_mask"], "width": 9, "offset": 0, "init_only": true},
+    {"path": ["\\p1_mask"], "width": 9, "offset": 0, "init_only": true},
+    {"path": ["\\tie"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\turn"], "width": 1, "offset": 0, "init_only": true},
+    {"path": ["\\win"], "width": 2, "offset": 0, "init_only": true}
+  ],
+  "steps": [
+    {"bits": "0000000000000000000000010100101000000000000000000000000"},
+    {"bits": "101010110110"},
+    {"bits": "010000100000"},
+    {"bits": "001010010100"}
+  ]
+}

@@ -1,0 +1,54 @@
+SBY 19:26:47 [bmc_bmc] Removing directory 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_bmc'.
+SBY 19:26:47 [bmc_cover] Removing directory 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_cover'.
+SBY 19:26:47 [bmc_prove] Removing directory 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_prove'.
+SBY 19:26:47 [bmc_prove] Copy 'C:\Users\Nimisha\verification_tb\tic_tac_toe\properties.sv' to 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_prove\src\properties.sv'.
+SBY 19:26:47 [bmc_prove] Copy 'C:\Users\Nimisha\verification_tb\tic_tac_toe\tic_tac_toe.sv' to 'C:\Users\Nimisha\verification_tb\tic_tac_toe\bmc_prove\src\tic_tac_toe.sv'.
+SBY 19:26:47 [bmc_prove] engine_0: smtbmc
+SBY 19:26:48 [bmc_prove] base: starting process "cd bmc_prove/src& yosys -ql ../model/design.log ../model/design.ys"
+SBY 19:26:48 [bmc_prove] base: finished (returncode=0)
+SBY 19:26:48 [bmc_prove] prep: starting process "cd bmc_prove/model& yosys -ql design_prep.log design_prep.ys"
+SBY 19:26:48 [bmc_prove] prep: finished (returncode=0)
+SBY 19:26:48 [bmc_prove] smt2: starting process "cd bmc_prove/model& yosys -ql design_smt2.log design_smt2.ys"
+SBY 19:26:48 [bmc_prove] smt2: finished (returncode=0)
+SBY 19:26:48 [bmc_prove] engine_0.basecase: starting process "cd bmc_prove& yosys-smtbmc --presat --unroll --noprogress -t 10  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 19:26:48 [bmc_prove] engine_0.induction: starting process "cd bmc_prove& yosys-smtbmc --presat --unroll -i --noprogress -t 10  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Solver: yices
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
+SBY 19:26:48 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
+SBY 19:26:49 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
+SBY 19:26:49 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
+SBY 19:26:49 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
+SBY 19:26:49 [bmc_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
+SBY 19:26:49 [bmc_prove] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 19:26:49 [bmc_prove] engine_0.induction: ##   0:00:00  Solver: yices
+SBY 19:26:49 [bmc_prove] engine_0.induction: ##   0:00:00  Trying induction in step 10..
+SBY 19:26:49 [bmc_prove] engine_0.induction: ##   0:00:00  Trying induction in step 9..
+SBY 19:26:49 [bmc_prove] engine_0.induction: ##   0:00:00  Trying induction in step 8..
+SBY 19:26:49 [bmc_prove] engine_0.induction: ##   0:00:00  Trying induction in step 7..
+SBY 19:26:49 [bmc_prove] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY 19:26:49 [bmc_prove] engine_0.induction: ##   0:00:00  Status: passed
+SBY 19:26:49 [bmc_prove] engine_0.induction: finished (returncode=0)
+SBY 19:26:49 [bmc_prove] engine_0.induction: Status returned by engine for induction: pass
+SBY 19:26:49 [bmc_prove] engine_0.basecase: finished (returncode=0)
+SBY 19:26:49 [bmc_prove] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 19:26:49 [bmc_prove] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY 19:26:49 [bmc_prove] summary: Elapsed process time unvailable on Windows
+SBY 19:26:49 [bmc_prove] summary: engine_0 (smtbmc) returned pass for basecase
+SBY 19:26:49 [bmc_prove] summary: engine_0 (smtbmc) returned pass for induction
+SBY 19:26:49 [bmc_prove] summary: engine_0 did not produce any traces
+SBY 19:26:49 [bmc_prove] summary: successful proof by k-induction.
+SBY 19:26:49 [bmc_prove] DONE (PASS, rc=0)

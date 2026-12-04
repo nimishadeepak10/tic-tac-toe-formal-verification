@@ -1,0 +1,8 @@
+# running in bmc_bmc/src/
+read -formal -sv properties.sv tic_tac_toe.sv
+prep -top tic_tac_toe
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il
