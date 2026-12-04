@@ -3,11 +3,13 @@
 ## Overview
 
 This is a formal verification project for a simple two-player tic-tac-toe design.
-The RTL (`tic_tac_toe.sv`) was generated with Claude. The verification — the
-checker module (`properties.sv`), the SymbiYosys setup (`bmc.sby`), the bug
-report, and the verification plan — is independent work, covering every
-assumption, assertion, and cover property, debugged through to a clean pass
-under bounded model checking, cover, and full k-induction.
+The RTL (`tic_tac_toe.sv`) and the initial checker boilerplate were generated with
+Claude. The verification itself — every assumption, assertion, and cover property
+in `properties.sv`, the SymbiYosys setup (`bmc.sby`), and the verification plan —
+is independent work, debugged through to a clean pass under bounded model
+checking, cover, and full k-induction. `BUG_REPORT.md` documents each
+verification-methodology bug found along the way, diagnosed directly from the
+SymbiYosys log output and VCD/trace files from the failing runs.
 
 Formal verification was used instead of simulation because it mathematically
 proves a property holds for every possible input sequence, not just a finite
@@ -21,8 +23,7 @@ from the board state — it does not trust the design's own internal logic for a
 of these, so a bug in the design can't hide behind a matching bug in the checker.
 
 See `VERIFICATION_PLAN.md` for the full list of assumptions, assertions, and cover
-properties in plain English, and `BUG_REPORT.md` for the verification-methodology
-bugs found and fixed along the way (property-writing mistakes, not RTL mistakes).
+properties in plain English.
 
 ## Tools
 
